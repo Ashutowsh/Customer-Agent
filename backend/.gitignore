@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# Docker
+*.pid
+
+# OS files
+.DS_Store
